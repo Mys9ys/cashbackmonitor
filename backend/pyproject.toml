@@ -1,0 +1,26 @@
+[tool.poetry]
+name = "cashback-monitor-backend"
+version = "0.1.0"
+description = "Backend for Cashback Monitor application"
+authors = ["Your Name <your.email@example.com>"]
+license = "MIT"
+
+[tool.poetry.dependencies]
+python = "^3.9"
+fastapi = "^0.68.0"
+"uvicorn[standard]" = "^0.15.0"
+sqlalchemy = "^1.4.25"
+databases = "^0.5.0"
+pydantic = "^1.8.2"
+python-multipart = "^0.0.5"
+pillow = "^8.3.2"
+celery = "^5.1.2"
+redis = "^3.5.3"
+
+[tool.poetry.group.dev.dependencies]
+pytest = "^6.2.5"
+httpx = "^0.19.0"
+
+[build-system]
+requires = ["poetry-core>=1.0.0"]
+build-backend = "poetry.core.masonry.api"

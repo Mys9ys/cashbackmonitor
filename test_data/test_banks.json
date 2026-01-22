@@ -1,0 +1,14 @@
+[
+  {
+    "name": "Сбербанк",
+    "logo_url": "https://example.com/sberbank-logo.png"
+  },
+  {
+    "name": "Тинькофф",
+    "logo_url": "https://example.com/tinkoff-logo.png"
+  },
+  {
+    "name": "Альфа-Банк",
+    "logo_url": "https://example.com/alfabank-logo.png"
+  }
+]

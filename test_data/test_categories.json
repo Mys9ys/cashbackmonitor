@@ -1,0 +1,32 @@
+[
+  {
+    "name": "Кино",
+    "description": "Кешбэк за покупки в кинотеатрах и стриминговых сервисах",
+    "icon_url": "https://example.com/icons/cinema.png"
+  },
+  {
+    "name": "Рестораны",
+    "description": "Кешбэк за посещение ресторанов и кафе",
+    "icon_url": "https://example.com/icons/restaurant.png"
+  },
+  {
+    "name": "Онлайн-шопинг",
+    "description": "Кешбэк за покупки в интернет-магазинах",
+    "icon_url": "https://example.com/icons/online-shopping.png"
+  },
+  {
+    "name": "Заправки",
+    "description": "Кешбэк за заправку автомобиля",
+    "icon_url": "https://example.com/icons/gas-station.png"
+  },
+  {
+    "name": "Супермаркеты",
+    "description": "Кешбэк за покупки в продуктовых магазинах",
+    "icon_url": "https://example.com/icons/supermarket.png"
+  },
+  {
+    "name": "Фитнес",
+    "description": "Кешбэк за абонементы в спортзалы",
+    "icon_url": "https://example.com/icons/fitness.png"
+  }
+]
